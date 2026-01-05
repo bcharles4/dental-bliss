@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:id="@+id/main"
+    android:padding="24dp"
+    tools:context=".PaymentActivity">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="20dp"
+        android:orientation="vertical"
+        android:gravity="center_horizontal">
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/paymentTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Dentabliss Payment"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#333333"
+            android:paddingBottom="16dp" />
+
+        <!-- Instructions -->
+        <TextView
+            android:id="@+id/paymentInstructions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Select your preferred payment method below."
+            android:textSize="16sp"
+            android:textColor="#444"
+            android:paddingBottom="16dp" />
+
+        <!-- Payment Options -->
+        <RadioGroup
+            android:id="@+id/paymentOptions"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="24dp">
+
+            <RadioButton
+                android:id="@+id/radioGCash"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="GCash"
+                android:textSize="16sp"
+                android:textColor="#333"
+                android:padding="8dp" />
+
+            <RadioButton
+                android:id="@+id/radioBank"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Bank Transfer"
+                android:textSize="16sp"
+                android:textColor="#333"
+                android:padding="8dp" />
+
+            <RadioButton
+                android:id="@+id/radioCash"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Cash"
+                android:textSize="16sp"
+                android:textColor="#333"
+                android:padding="8dp" />
+        </RadioGroup>
+
+        <!-- QR Code Display -->
+        <ImageView
+            android:id="@+id/paymentQrImage"
+            android:layout_width="250dp"
+            android:layout_height="250dp"
+            android:visibility="gone"
+            android:scaleType="fitCenter"
+            android:paddingBottom="24dp"
+            android:contentDescription="Payment QR Code" />
+
+        <!-- Reminder -->
+        <TextView
+            android:id="@+id/emailReminder"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Once you've made the payment, please email your receipt before proceeding."
+            android:textSize="14sp"
+            android:textColor="#D32F2F"
+            android:textStyle="italic"
+            android:paddingBottom="24dp"
+            android:gravity="center" />
+
+        <!-- Confirm Button -->
+        <Button
+            android:id="@+id/btnConfirmReceipt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="I’ve Sent the Receipt"
+            android:textAllCaps="true"
+            android:backgroundTint="#6cc04a"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold" />
+
+        <!-- Back Button -->
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="BACK"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="@color/black"
+            android:layout_marginTop="30dp"
+            android:padding="12dp" />
+
+    </LinearLayout>
+</ScrollView>

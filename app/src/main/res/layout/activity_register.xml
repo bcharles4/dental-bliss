@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:fontFamily="@font/opensans_regular"
+    android:background="@color/white"
+    android:orientation="vertical"
+    tools:context=".Register">
+
+    <ImageView
+        android:layout_width="150dp"
+        android:layout_height="150dp"
+        android:layout_gravity="center"
+        android:layout_marginTop="10dp"
+        android:importantForAccessibility="no"
+        android:src="@drawable/ic_logo" />
+
+    <TextView
+        android:id="@+id/Signuptext"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginBottom="15dp"
+        android:text="@string/Register"
+        android:textAlignment="center"
+        android:textColor="@color/black"
+        android:textSize="38sp"
+        android:textStyle="bold" />
+
+    <!-- Name -->
+    <EditText
+        android:id="@+id/inputName"
+        android:inputType="textPersonName"
+        android:layout_width="300dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/edittext_background"
+        android:drawableStart="@drawable/name_icon"
+        android:drawablePadding="8dp"
+        android:hint="Name"
+        android:padding="8dp"
+        android:textColor="@color/black"
+        android:textColorHint="#1D1A1A" />
+
+
+    <!-- OTP input -->
+    <EditText
+        android:id="@+id/inputOtp"
+        android:layout_width="300dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/edittext_background"
+        android:drawableStart="@drawable/lock"
+        android:drawablePadding="8dp"
+        android:hint="Enter OTP"
+        android:inputType="number"
+        android:padding="8dp"
+        android:textColor="@color/black"
+        android:textColorHint="#1D1A1A"
+        android:visibility="gone" />
+
+    <!-- Verify OTP -->
+    <Button
+        android:id="@+id/btnVerifyOtp"
+        android:layout_width="300dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="8dp"
+        android:backgroundTint="#22C55E"
+        android:text="Verify OTP"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:visibility="gone" />
+
+    <!-- Email -->
+    <EditText
+        android:id="@+id/inputEmail"
+        android:autofillHints="emailAddress"
+        android:inputType="textEmailAddress"
+        android:layout_width="300dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/edittext_background"
+        android:drawableStart="@drawable/email_icon"
+        android:drawablePadding="8dp"
+        android:hint="@string/Email"
+        android:padding="8dp"
+        android:textColor="@color/black"
+        android:textColorHint="#1D1A1A" />
+
+    <!-- Phone Number -->
+    <EditText
+        android:id="@+id/inputPhone"
+        android:layout_width="300dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/edittext_background"
+        android:drawableStart="@drawable/ic_phone"
+        android:drawablePadding="8dp"
+        android:hint="Phone Number"
+        android:inputType="phone"
+        android:maxLength="11"
+        android:padding="8dp"
+        android:textColor="@color/black"
+        android:textColorHint="#1D1A1A" />
+
+
+    <!-- Password -->
+    <EditText
+        android:id="@+id/inputPassword"
+        android:inputType="textPassword"
+        android:autofillHints="password"
+        android:layout_width="300dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/edittext_background"
+        android:drawableStart="@drawable/lock"
+        android:drawablePadding="8dp"
+        android:hint="@string/Password"
+        android:padding="8dp"
+        android:textColor="@color/black"
+        android:textColorHint="#1D1A1A" />
+
+    <!-- Confirm Password -->
+    <EditText
+        android:id="@+id/inputconfirmPass"
+        android:inputType="textPassword"
+        android:layout_width="300dp"
+        android:layout_height="50dp"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/edittext_background"
+        android:drawableStart="@drawable/lock"
+        android:drawablePadding="8dp"
+        android:hint="@string/Confirm_password"
+        android:padding="8dp"
+        android:textColor="@color/black"
+        android:textColorHint="#1D1A1A" />
+
+    <!-- Register -->
+    <Button
+        android:id="@+id/btnRegister"
+        android:layout_width="300dp"
+        android:layout_height="60dp"
+        android:layout_marginTop="30dp"
+        android:backgroundTint="#2563EB"
+        android:text="@string/Register"
+        android:textColor="@color/white"
+        android:textSize="19sp" />
+
+    <!-- Already have account -->
+    <TextView
+        android:id="@+id/textreg"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:layout_marginTop="15dp"
+        android:text="@string/already_have_account_question_Login"
+        android:textAlignment="center"
+        android:textColor="@color/black"
+        android:textSize="19sp"
+        android:clickable="true"
+        android:focusable="true" />
+
+</LinearLayout>

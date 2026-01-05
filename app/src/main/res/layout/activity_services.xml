@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="24dp"
+    android:id="@+id/main"
+
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="20dp"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/titleServices"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="DentaBliss Services"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#333333"
+            android:layout_gravity="center"
+            android:paddingBottom="16dp" />
+
+        <!-- Service 1 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="• Dental Check-ups"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#444"
+            android:paddingTop="12dp" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Regular examinations to ensure your teeth and gums are healthy, preventing future dental problems."
+            android:textSize="14sp"
+            android:textColor="#777"
+            android:paddingBottom="12dp" />
+
+        <!-- Service 2 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="• Teeth Cleaning"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#444"
+            android:paddingTop="12dp" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Professional cleaning to remove plaque, tartar, and stains for improved oral hygiene and brighter teeth."
+            android:textSize="14sp"
+            android:textColor="#777"
+            android:paddingBottom="12dp" />
+
+        <!-- Service 3 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="• Tooth Extraction"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#444"
+            android:paddingTop="12dp" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Safe removal of damaged or problematic teeth to protect your overall oral health."
+            android:textSize="14sp"
+            android:textColor="#777"
+            android:paddingBottom="12dp" />
+
+        <!-- Service 4 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="• Fillings and Restorations"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#444"
+            android:paddingTop="12dp" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Repair cavities and restore damaged teeth using modern, tooth-colored filling materials."
+            android:textSize="14sp"
+            android:textColor="#777"
+            android:paddingBottom="12dp" />
+
+        <!-- Service 5 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="• Teeth Whitening"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#444"
+            android:paddingTop="12dp" />
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Enhance your smile with safe and effective teeth whitening treatments."
+            android:textSize="14sp"
+            android:textColor="#777"
+            android:paddingBottom="12dp" />
+
+        <!-- Add more services as needed -->
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="BACK"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="@color/black"
+            android:layout_marginTop="30dp"
+            android:padding="12dp" />
+
+    </LinearLayout>
+</ScrollView>

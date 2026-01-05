@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "781165879537",
+    "project_id": "dentabliss",
+    "storage_bucket": "dentabliss.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:781165879537:android:43d7b821cbe6d89095c950",
+        "android_client_info": {
+          "package_name": "com.bliss.dental"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAyD81Nyl7exlbXjuWiLP2YR6iL65tLC1g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:781165879537:android:d4a5f9a45d1d0a8b95c950",
+        "android_client_info": {
+          "package_name": "com.example.dental"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAyD81Nyl7exlbXjuWiLP2YR6iL65tLC1g"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

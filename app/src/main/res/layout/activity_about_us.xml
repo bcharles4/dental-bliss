@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/main"
+    android:padding="24dp"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_margin="20dp"
+        android:gravity="center_horizontal">
+
+        <!-- Logo at the top -->
+        <ImageView
+            android:id="@+id/aboutLogo"
+            android:layout_width="120dp"
+            android:layout_height="120dp"
+            android:src="@drawable/ic_logo"
+            android:contentDescription="Dentabliss Logo"
+            android:layout_gravity="center"
+            android:layout_marginBottom="16dp"
+            android:scaleType="fitCenter" />
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/titleAboutUs"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="About Dentabliss"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#333333"
+            android:layout_gravity="center"
+            android:paddingBottom="16dp" />
+
+        <!-- Introduction -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Dentabliss is your trusted partner in achieving and maintaining a healthy, beautiful smile. We are committed to providing top-quality dental care using the latest technologies and a patient-first approach."
+            android:textSize="16sp"
+            android:textColor="#666"
+            android:paddingBottom="16dp" />
+
+        <!-- Mission -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mission"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#444"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="To deliver personalized, affordable, and pain-free dental care that enhances our patients' overall well-being and confidence."
+            android:textSize="15sp"
+            android:textColor="#666"
+            android:paddingBottom="16dp" />
+
+        <!-- Vision -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Vision"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#444"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="To be the leading dental clinic known for innovation, compassion, and exceptional patient care across the region."
+            android:textSize="15sp"
+            android:textColor="#666"
+            android:paddingBottom="16dp" />
+
+        <!-- Team -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Our Team"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#444"
+            android:paddingBottom="8dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Our experienced team of dental professionals, hygienists, and support staff work together to ensure each visit is comfortable and effective. At Dentabliss, your smile is our priority."
+            android:textSize="15sp"
+            android:textColor="#666"
+            android:paddingBottom="24dp" />
+
+        <!-- Footer / Motto -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="“Healthy Smiles, Happy Lives.”"
+            android:textSize="16sp"
+            android:textStyle="italic"
+            android:textColor="#6cc04a"
+            android:gravity="center" />
+
+        <Button
+            android:id="@+id/btnBack"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="BACK"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="@color/black"
+            android:layout_marginTop="30dp"
+            android:padding="12dp" />
+    </LinearLayout>
+
+
+</ScrollView>
